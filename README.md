@@ -57,7 +57,16 @@ heavy frameworks.
 
 ## Build requirements
 
-The Gradle build requests a Java 25 toolchain and JavaFX 25.0.1. The included
+Applications normally consume the independently tagged JitPack artifact:
+
+```kotlin
+repositories { mavenCentral(); maven { url = uri("https://jitpack.io") } }
+dependencies {
+    implementation("com.github.eliezer-dev-software-enginner:megalodonte-router:0.0.0")
+}
+```
+
+For ecosystem development, the Gradle build requests a Java 25 toolchain and JavaFX 25.0.1. The included
 Gradle wrapper uses Gradle 9.2.0. It resolves dependencies from Maven Central
 and Maven Local, including `megalodonte:megalodonte-base-desktop:1.0.0-beta`.
 That base artifact must be available in one of those repositories before the
@@ -65,8 +74,8 @@ project can be built; this repository does not include its source or a setup
 procedure for it. With the dependency available, run `./gradlew build` from
 the repository root on a system that can execute the wrapper script.
 
-This is a library, not a standalone application. Its Gradle publication
-coordinates are `megalodonte:megalodonte-router-desktop:1.0.0-beta`.
+This is a library, not a standalone application. Its Maven Local publication
+coordinates remain `megalodonte:megalodonte-router-desktop:1.0.0-beta`.
 
 ------------------------------------------------------------------------
 
