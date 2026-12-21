@@ -1,4 +1,4 @@
-package megalodonte.router.v5;
+package megalodonte.router;
 
 import megalodonte.base.route.RouteNotFoundException;
 import megalodonte.base.route.Route;

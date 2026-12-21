@@ -6,5 +6,5 @@ module megalodonte.router.desktop {
 
     requires org.slf4j;
 
-    exports megalodonte.router.v5;
+    exports megalodonte.router;
 }
