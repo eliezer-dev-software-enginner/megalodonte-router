@@ -19,7 +19,7 @@ screen on a JavaFX `Stage` through a `ScreenManager`.
 > Since v5 the router is **navigation-only**: route storage (`RouteTable`),
 > screen lifecycle (`ScreenManager`) and window spawning (`ctx.spawnWindow()`)
 > live in `megalodonte-base-desktop`. This repository exports only
-> `megalodonte.router.v5`.
+> `megalodonte.router`.
 
 ------------------------------------------------------------------------
 
@@ -123,7 +123,7 @@ Wiring it up in `Main`:
 ``` java
 import megalodonte.application.MegalodonteApp;
 import megalodonte.base.route.RouteTable;
-import megalodonte.router.v5.Router;
+import megalodonte.router.Router;
 
 MegalodonteApp.run(AppHost.class, args, context -> {
     RouteTable table = new RouteTable(new AppRoutes().routes(), "home");
@@ -150,7 +150,7 @@ example, the expected parameter is:
 ## Navigating Between Screens
 
 Screens receive a context in their constructor — `ScreenContextInterface`
-(from `megalodonte.base.route.v2`). Use it to navigate:
+(from `megalodonte.base.route`). Use it to navigate:
 
 ``` java
 // Navigate within the current stage
@@ -176,7 +176,7 @@ Dynamic segments (`${id}`) are resolved into a `Map<String, String>` on the
 context — read them with `ctx.getParams()`, typically in the screen's constructor:
 
 ``` java
-import megalodonte.base.route.v2.ScreenContextInterface;
+import megalodonte.base.route.ScreenContextInterface;
 import megalodonte.base.components.Component;
 import megalodonte.base.components.ScreenComponent;
 

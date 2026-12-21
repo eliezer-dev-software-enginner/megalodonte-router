@@ -1,4 +1,4 @@
-package megalodonte.router.v5;
+package megalodonte.router;
 
 import javafx.stage.Stage;
 import megalodonte.application.Context;
@@ -13,7 +13,7 @@ import org.slf4j.LoggerFactory;
  * Central routing manager responsible ONLY for navigation.
  *
  * <p>Route storage ({@link RouteTable}) and window spawning
- * ({@code megalodonte.base.route.v2.ScreenContextBase}) live in megalodonte-base.</p>
+ * ({@code megalodonte.base.route.ScreenContextBase}) live in megalodonte-base.</p>
  *
  * <p>Example Usage:</p>
  * <pre>{@code
